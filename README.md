@@ -8,6 +8,17 @@ b站up主[Koala聊开源](https://space.bilibili.com/489667127)的《hacker news
 1. 添加黑白切换功能（右上角的控件）
 2. 搜索功能（快速定位到相关表格）
 
+## [视频链接](https://www.bilibili.com/video/av117697538951469)
+
+|时间轴|简介|链接|
+|:--:|:--:|:--:|
+|[00:09](https://www.bilibili.com/video/av117697538951469?t=9)|Exact ｜ Expo 全平台应用框架| |
+|[01:08](https://www.bilibili.com/video/av117697538951469?t=68)|Arke ｜ Windows 文件管理器| |
+|[01:55](https://www.bilibili.com/video/av117697538951469?t=115)|Inkling 2 Mini ｜ 本地能跑的循环模型| |
+|[02:54](https://www.bilibili.com/video/av117697538951469?t=174)|npkill 1.0 ｜ 开发垃圾清理工具| |
+|[03:43](https://www.bilibili.com/video/av117697538951469?t=223)|Svix ｜ 开源 Webhook 发送服务| |
+|[04:40](https://www.bilibili.com/video/av117697538951469?t=280)|Shirudo ｜ Linux 虚拟安全补丁| |
+
 ## [视频链接](https://www.bilibili.com/video/av117657240143855)
 
 |时间轴|简介|链接|

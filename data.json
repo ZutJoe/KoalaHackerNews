@@ -1,5 +1,45 @@
 [
   {
+    "aid": 117697538951469,
+    "hn_items": {
+      "times": [
+        {
+          "minutes": 0,
+          "seconds": 9
+        },
+        {
+          "minutes": 1,
+          "seconds": 8
+        },
+        {
+          "minutes": 1,
+          "seconds": 55
+        },
+        {
+          "minutes": 2,
+          "seconds": 54
+        },
+        {
+          "minutes": 3,
+          "seconds": 43
+        },
+        {
+          "minutes": 4,
+          "seconds": 40
+        }
+      ],
+      "introduces": [
+        "Exact ｜ Expo 全平台应用框架",
+        "Arke ｜ Windows 文件管理器",
+        "Inkling 2 Mini ｜ 本地能跑的循环模型",
+        "npkill 1.0 ｜ 开发垃圾清理工具",
+        "Svix ｜ 开源 Webhook 发送服务",
+        "Shirudo ｜ Linux 虚拟安全补丁"
+      ],
+      "links": []
+    }
+  },
+  {
     "aid": 117657240143855,
     "hn_items": {
       "times": [
