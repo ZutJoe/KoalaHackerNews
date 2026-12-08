@@ -8,6 +8,17 @@ b站up主[Koala聊开源](https://space.bilibili.com/489667127)的《hacker news
 1. 添加黑白切换功能（右上角的控件）
 2. 搜索功能（快速定位到相关表格）
 
+## [视频链接](https://www.bilibili.com/video/av117736965408377)
+
+|时间轴|简介|链接|
+|:--:|:--:|:--:|
+|[00:09](https://www.bilibili.com/video/av117736965408377?t=9)|ty 1.0 ｜ 高性能 Python 类型检查器| |
+|[01:03](https://www.bilibili.com/video/av117736965408377?t=63)|后量子迁移 ｜ NSA 紧急安全建议| |
+|[02:01](https://www.bilibili.com/video/av117736965408377?t=121)|Qwen4-35B-A3B ｜ 本地高性能 MoE 模型| |
+|[02:54](https://www.bilibili.com/video/av117736965408377?t=174)|nvdriver ｜ Rust 版 NVIDIA 开源驱动| |
+|[03:44](https://www.bilibili.com/video/av117736965408377?t=224)|Gnomon ｜ Postgres 分支管理扩展| |
+|[04:29](https://www.bilibili.com/video/av117736965408377?t=269)|Weavon ｜ Rust 版 Pandoc| |
+
 ## [视频链接](https://www.bilibili.com/video/av117697538951469)
 
 |时间轴|简介|链接|

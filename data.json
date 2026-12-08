@@ -1,5 +1,45 @@
 [
   {
+    "aid": 117736965408377,
+    "hn_items": {
+      "times": [
+        {
+          "minutes": 0,
+          "seconds": 9
+        },
+        {
+          "minutes": 1,
+          "seconds": 3
+        },
+        {
+          "minutes": 2,
+          "seconds": 1
+        },
+        {
+          "minutes": 2,
+          "seconds": 54
+        },
+        {
+          "minutes": 3,
+          "seconds": 44
+        },
+        {
+          "minutes": 4,
+          "seconds": 29
+        }
+      ],
+      "introduces": [
+        "ty 1.0 ｜ 高性能 Python 类型检查器",
+        "后量子迁移 ｜ NSA 紧急安全建议",
+        "Qwen4-35B-A3B ｜ 本地高性能 MoE 模型",
+        "nvdriver ｜ Rust 版 NVIDIA 开源驱动",
+        "Gnomon ｜ Postgres 分支管理扩展",
+        "Weavon ｜ Rust 版 Pandoc"
+      ],
+      "links": []
+    }
+  },
+  {
     "aid": 117697538951469,
     "hn_items": {
       "times": [
