@@ -8,6 +8,17 @@ b站up主[Koala聊开源](https://space.bilibili.com/489667127)的《hacker news
 1. 添加黑白切换功能（右上角的控件）
 2. 搜索功能（快速定位到相关表格）
 
+## [视频链接](https://www.bilibili.com/video/av117816372037044)
+
+|时间轴|简介|链接|
+|:--:|:--:|:--:|
+|[00:09](https://www.bilibili.com/video/av117816372037044?t=9)|Skydive ｜ 实时语音结合电脑操控| |
+|[00:55](https://www.bilibili.com/video/av117816372037044?t=55)|Rattle ｜ 可形式化验证的编程语言| |
+|[01:40](https://www.bilibili.com/video/av117816372037044?t=100)|GiliGili ｜ 原生 B 站桌面客户端| |
+|[02:20](https://www.bilibili.com/video/av117816372037044?t=140)|Grad ｜ 开源后训练工具链| |
+|[03:10](https://www.bilibili.com/video/av117816372037044?t=190)|Magnitude ｜ 本地大模型推理引擎| |
+|[04:03](https://www.bilibili.com/video/av117816372037044?t=243)|TabRetake ｜ 录制可重放的网页 demo| |
+
 ## [视频链接](https://www.bilibili.com/video/av117736965408377)
 
 |时间轴|简介|链接|

@@ -1,5 +1,45 @@
 [
   {
+    "aid": 117816372037044,
+    "hn_items": {
+      "times": [
+        {
+          "minutes": 0,
+          "seconds": 9
+        },
+        {
+          "minutes": 0,
+          "seconds": 55
+        },
+        {
+          "minutes": 1,
+          "seconds": 40
+        },
+        {
+          "minutes": 2,
+          "seconds": 20
+        },
+        {
+          "minutes": 3,
+          "seconds": 10
+        },
+        {
+          "minutes": 4,
+          "seconds": 3
+        }
+      ],
+      "introduces": [
+        "Skydive ｜ 实时语音结合电脑操控",
+        "Rattle ｜ 可形式化验证的编程语言",
+        "GiliGili ｜ 原生 B 站桌面客户端",
+        "Grad ｜ 开源后训练工具链",
+        "Magnitude ｜ 本地大模型推理引擎",
+        "TabRetake ｜ 录制可重放的网页 demo"
+      ],
+      "links": []
+    }
+  },
+  {
     "aid": 117736965408377,
     "hn_items": {
       "times": [
