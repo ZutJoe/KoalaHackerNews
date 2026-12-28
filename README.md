@@ -8,6 +8,17 @@ b站up主[Koala聊开源](https://space.bilibili.com/489667127)的《hacker news
 1. 添加黑白切换功能（右上角的控件）
 2. 搜索功能（快速定位到相关表格）
 
+## [视频链接](https://www.bilibili.com/video/av117856066863280)
+
+|时间轴|简介|链接|
+|:--:|:--:|:--:|
+|[00:09](https://www.bilibili.com/video/av117856066863280?t=9)|Pi Roam ｜ Pi 多人协作 Agent| |
+|[00:49](https://www.bilibili.com/video/av117856066863280?t=49)|SleepyToken ｜ 闲置额度调度工具| |
+|[01:22](https://www.bilibili.com/video/av117856066863280?t=82)|Content Mapper ｜ TS 编译器插件| |
+|[02:03](https://www.bilibili.com/video/av117856066863280?t=123)|Mesmer TTS ｜ 浏览器本地语音合成| |
+|[02:45](https://www.bilibili.com/video/av117856066863280?t=165)|Inferrax ｜ Mac 本地推理引擎| |
+|[03:32](https://www.bilibili.com/video/av117856066863280?t=212)|Elaris ｜ Ladybird 内核浏览器| |
+
 ## [视频链接](https://www.bilibili.com/video/av117816372037044)
 
 |时间轴|简介|链接|

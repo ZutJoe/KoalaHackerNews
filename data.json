@@ -1,5 +1,45 @@
 [
   {
+    "aid": 117856066863280,
+    "hn_items": {
+      "times": [
+        {
+          "minutes": 0,
+          "seconds": 9
+        },
+        {
+          "minutes": 0,
+          "seconds": 49
+        },
+        {
+          "minutes": 1,
+          "seconds": 22
+        },
+        {
+          "minutes": 2,
+          "seconds": 3
+        },
+        {
+          "minutes": 2,
+          "seconds": 45
+        },
+        {
+          "minutes": 3,
+          "seconds": 32
+        }
+      ],
+      "introduces": [
+        "Pi Roam ｜ Pi 多人协作 Agent",
+        "SleepyToken ｜ 闲置额度调度工具",
+        "Content Mapper ｜ TS 编译器插件",
+        "Mesmer TTS ｜ 浏览器本地语音合成",
+        "Inferrax ｜ Mac 本地推理引擎",
+        "Elaris ｜ Ladybird 内核浏览器"
+      ],
+      "links": []
+    }
+  },
+  {
     "aid": 117816372037044,
     "hn_items": {
       "times": [
